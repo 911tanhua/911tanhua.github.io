@@ -44,7 +44,7 @@ var urls=[];
           
       
                                                                                  
-var JumpPage="https://91tanhua3.net";
+var JumpPage="https://91tanhua4.net";
 
 var newestUrls = [];
 
