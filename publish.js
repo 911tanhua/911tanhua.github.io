@@ -37,14 +37,14 @@ var emails = [
 ];
 
 var urls=[]; 
-       urls.push(".ykcjexsa.cc");  
+       urls.push(".llthfqnxw.cc");  
+       urls.push(".ykcjexsa.cc");
        urls.push(".ifbxhuxi.cc");
-       urls.push(".ofhjokkk.cc");
        
           
       
                                                                                  
-var JumpPage="https://91tanhua4.net";
+var JumpPage="https://91tanhua5.net";
 
 var newestUrls = [];
 
