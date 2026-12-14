@@ -33,7 +33,7 @@ function getRandomString() {
     return result;
 }
 var emails = [
-    'xiaolanx36@gmail.com'
+    '911tanhua@gmail.com'
 ];
 
 var urls=[];
