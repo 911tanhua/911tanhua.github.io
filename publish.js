@@ -70,7 +70,7 @@ var otherUrls = [
 ];
 var foreverUrls = [
 	'https://911tanhua.com/',
-	
+	'http://911tanhua.net/',
    
 	
 	
