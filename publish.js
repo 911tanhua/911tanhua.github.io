@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[];
-        urls.push(".gbfrmcwoi.cc");   
-        urls.push(".gyzopjml.cc");  
-        urls.push(".llthfqnxw.cc");    
+        urls.push(".gyzopjml.cc");   
+        urls.push(".gbfrmcwoi.cc");  
+        urls.push(".gyzopjml.cc");    
     
 
 var newestUrls = [];
