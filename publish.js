@@ -37,9 +37,9 @@ var emails = [
 ];
 
 var urls=[];
-        urls.push(".aveptfduxf.cc");   
-        urls.push(".gbfrmcwoi.cc");  
-        urls.push(".gyzopjml.cc");    
+        urls.push(".oqsvamnkly.cc");   
+        urls.push(".aveptfduxf.cc");  
+        urls.push(".gbfrmcwoi.cc");    
     
 
 var newestUrls = [];
@@ -50,9 +50,9 @@ for(var i =0;i<urls.length*3;i++){
 }
 
 var newestEntryUrls = [
+    'https://91tanhua8.net',
     'https://91tanhua7.net',
-    'https://91tanhua6.net',
-    'https://91tanhua5.net'
+    'https://91tanhua6.net'
 ];
 
 // var newestUrls = [
